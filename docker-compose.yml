@@ -1,0 +1,9 @@
+services:
+  app:
+    build: .
+    ports:
+      - "3000:3000"
+    environment:
+      XTS_TOKEN: "${XTS_TOKEN:-sliao530}"
+      PORT: "3000"
+    restart: unless-stopped
